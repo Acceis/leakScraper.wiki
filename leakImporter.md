@@ -4,6 +4,7 @@ LeakImporter is the tool dedicated to import leaks into your mysql database. It 
 
 ### Using leakImporter
 `python3 leakImporter.py <leakName> <leakFile>`
+
 Eg: `python3 leakImporter.py Tumblr tumblr.txt`
 
 #### Side note
