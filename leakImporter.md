@@ -7,7 +7,9 @@ LeakImporter is the tool dedicated to import leaks into your mysql database. It 
 
 Eg: `python3 leakImporter.py Tumblr tumblr.txt`
 
-#### Side note
+#### Side notes
 You will need enough disk space to store your leak file twice. Leak Importer creates a copy of the file in your /tmp (not for fun ofc, for processing purposes).
 
 LeakImporter **DO NOT HANDLE DUPLICATES**. Doing so reduces processing time and performances by several orders of magnitude.
+
+If, for any reason, leakImporter cannot import a credential, it will add it in the file '<yourFile>_not_imported.txt'.
