@@ -8,7 +8,7 @@ Usage : `python3 leakStandardizer.py <leakFile> <cleanOutput> <errorOutput>`.
 
 The previous command line will extract the matching credentials lines into the cleanOutput. Lines not matching the expected format will be put inside the errorOutput file.
 
-*screenshot to come here*
+![](https://github.com/Acceis/leakScraper/blob/master/screenshots/leakStandardizer.png)
 
 When launching leakStandardizer, the program will expect you to provide a regular expression. Lines matching this regular expression will be considered as valid. The regular expression must specify where is the email and where is the hash or the plain password for each line it parses. This specification is done through the following named capturing groups : 'email', 'hash' and 'plain'.
 
