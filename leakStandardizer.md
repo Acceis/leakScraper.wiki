@@ -6,7 +6,7 @@ LeakStandardizer will help you in extracting 99% of the credentials inside your 
 ## Using leakStandardizer
 Usage : `python3 leakStandardizer.py <leakFile> <cleanOutput> <errorOutput>`.
 
-The previous command line will extract the matching credentials lines into the cleanOutput. Lines not matching the expected format will be put inside the errorOutput file.
+The previous command line will extract the matching credentials lines into the *cleanOutput* file. Lines not matching the expected format will be put inside the *errorOutput* file.
 
 ![](https://github.com/Acceis/leakScraper/blob/master/screenshots/leakStandardizer.png)
 
