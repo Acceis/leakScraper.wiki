@@ -7,4 +7,4 @@ It's only work is to retrieve credentials efficiently from database.
 
 ### Using leakScraper
 To get results, just enter the domain corresponding to the organization you are interested in.
-*screenshot to come*
+![](https://github.com/Acceis/leakScraper/blob/master/screenshots/leakScraper.png)
