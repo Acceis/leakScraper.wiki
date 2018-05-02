@@ -1,5 +1,3 @@
-# Usage of leakScraper
-
 ### What is leakScraper
 LeakScraper is the main interface you can use to search into your database full of credentials.
 It's only work is to retrieve credentials efficiently from database.
