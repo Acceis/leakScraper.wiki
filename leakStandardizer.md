@@ -24,4 +24,6 @@ As this syntax is quite tedious, some shortcuts have been implemented :
 Lines matching your regular expression will go in your *cleanOutput* file, under the following format : `email:hash:plain`, one credential per line.
 Lines that do not match your regular expression, or lines containing non printable/non ascii characters will go in your *errorOutput* file for later use.
 
+**The only restriction** that you must take into account is that leakStandardizer is designed to process files made of several lines, each file representing a credential. If your leak is not respecting this statement (mysql dump for example, where credentials are inside a one-line INSERT statement), you will have to manually edit it (sed/awk) to get back to an easily parsable file : one credential per line.
+
 A common process using this tool is to concatenate your initial leak files together into a single file, use leakScraper along with a first pattern (regular expression), then, fire leakscraper against your error file using a second pattern and so on. Each iteration will reduce the number of error lines produced. The final goal is to have exclusively lines containing either no password or invalid/no email inside your error file.
