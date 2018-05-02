@@ -1,0 +1,12 @@
+# Usage of leakScraper
+
+### What is leakScraper
+LeakScraper is the main interface you can use to search into your database full of credentials.
+It's only work is to retrieve credentials efficiently from database.
+
+### Starting leakScraper
+`python3 leakScraper.py`
+
+### Using leakScraper
+To get results, just enter the domain corresponding to the organization you are interested in.
+*screenshot to come*
