@@ -1,6 +1,6 @@
 ### What is leakImporter
 LeakImporter is the tool dedicated to import leaks into your mysql/mongodb database. It takes a standardized leak file in input.
-![](https://github.com/Acceis/leakScraper/blob/master/screenshots/leakImporter.png)
+![](https://github.com/Acceis/leakScraper/blob/mongodb/screenshots/leakImporter.png)
 
 ### Using leakImporter
 `python3 leakImporter.py <leakName> <leakFile>`
