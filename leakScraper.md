@@ -9,7 +9,7 @@ Then, navigate to `localhost:8080` with your favorite web browser.
 
 ### Using leakScraper
 To get results, just enter the domain corresponding to the organization you are interested in.
-![](https://github.com/Acceis/leakScraper/blob/master/screenshots/leakScraper.png)
+![](https://github.com/Acceis/leakScraper/blob/mongodb/screenshots/leakScraper.png)
 
 **Exporting credentials**
 
