@@ -15,3 +15,4 @@ LeakImporter **DO NOT HANDLE DUPLICATES**. Doing so reduces processing time and 
 If, for any reason, leakImporter cannot import a credential, it will add it in the file '<yourFile>_not_imported.txt'.
 
 LeakImporter will not import emails belonging to private individuals. Email addresses having a domain from a fixed set will not be imported such as mails like "@gmail.com","@hotmail.com" etc. These addresses do not have any value as we want to search specific companies email addresses. Private individuals are not interesting for our use case.
+If you want to change this behaviour, feel free to edit leakImporter.py, the list is easily modifiable and can be empty.
